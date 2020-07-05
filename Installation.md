@@ -91,7 +91,7 @@ By default, the script is set to interface with Komplete Kontrol S-Series MK2 de
 
 5. Once set to the right value, just save the file and go to the next step.
 
-If you are using more than one keyboards from different series, on FL Studio you can go to View > Script output, click on the tab with the name of the device that is behaving badly (the main issue would be that the 4D Encoder doesn't act as expected) and run modify the value of the `DEVICE_SERIES` variable at runtime. 
+If you are using more than one keyboard and they are from different series, on FL Studio you can go to View > Script output, click on the tab with the name of the device that is behaving badly (the main issue would be that the 4D Encoder doesn't act as expected) and run modify the value of the `DEVICE_SERIES` variable at runtime. 
 
 You'll have to do this every time you launch FL Studio and only for that device, but you can also duplicate the `device_Komplete Kontrol.py` file, open the copy, change the value of the variable and change the `# name` field on the first line of the script so it doesn't get confused with the other one.
 
