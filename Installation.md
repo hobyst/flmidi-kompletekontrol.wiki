@@ -45,7 +45,7 @@ Indifferently of whatever installation method you used, the folder structure ins
 
 - `Native Instruments Komplete Kontrol/`
   
-  - `.git` (this folder will appear if you used the Git method)
+  - `.git/` (this folder will appear if you used the Git method)
   - `nihia/`
     - ...
     - `nihia.py`
@@ -55,8 +55,6 @@ Indifferently of whatever installation method you used, the folder structure ins
   - ...
 
 - ...
-
-
 
 If inside the `nihia` folder there's no file called `nihia.py`, then you got the wrong asset file from the Releases page or you did `git clone` without the `--recurse-submodules` argument.
 
