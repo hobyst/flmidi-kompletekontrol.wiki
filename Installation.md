@@ -127,4 +127,16 @@ Now the device should have entered into deep integration mode, and the mixer sho
 
 ## Troubleshooting
 
-- **There's no DAW MIDI port (Windows):** The DAW port is a virtual MIDI port created by the drivers of the keyboard when they detect a Komplete Keyboard connected. If it doesn't appear then it might be due to a corrupt driver install or an error on the initialization of the driver. Try to reboot your PC. If that doesn't work, then launch Native Access as an administrator, uninstall Komplete Kontrol, reboot your PC, launch Native Access as an administrator again and re-install Komplete Kontrol.
+- **There's no DAW MIDI port (Windows):** The DAW port is a virtual MIDI port created by the drivers of the keyboard when they detect a Komplete Keyboard connected. If it doesn't appear then it might be due to a corrupt driver install or an error on the initialization of the driver. Try to reboot your PC. If that doesn't work, then:
+  
+  - Disconnect any NI device from your PC
+  
+  - Go to the Windows Settings (or the Control Panel) and uninstall all of the Komplete Kontrol named elements on the Apps and Features list:
+    
+    ![](resources/installation/troubleshooting-1.png)
+  
+  - Restart your computer
+  
+  - Run Native Access as an administrator and re-install Komplete Kontrol
+  
+  - Run Komplete Kontrol as an administrator to finalize the installation of the drivers
