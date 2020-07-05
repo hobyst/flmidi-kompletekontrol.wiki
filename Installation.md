@@ -105,7 +105,7 @@ You'll have to do this every time you launch FL Studio and only for that device,
    
     ![](resources/installation/script-assignment-1.png)
    
-    There will be from 2 to 3 MIDI devices with the Komplete Kontrol name on it for each keyboard connected. The one we are interested on is the one with the "DAW" tag on it. This port is used by NI devices to send and recieve commands to and from the DAW software the user is using to enable the deep integration features.
+   There will be from 2 to 3 MIDI devices with the Komplete Kontrol name on it for each keyboard connected. The one we are interested on is the one with the "DAW" tag on it. This port is used by NI devices to send and recieve commands to and from the DAW software the user is using to enable the deep integration features.
 
 4. Click on the DAW device entries on both Output and Input lists and assign them a port. It can be any port you want, but it has to be the same on both.
    
