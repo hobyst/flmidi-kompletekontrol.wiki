@@ -124,3 +124,7 @@ You'll have to do this every time you launch FL Studio and only for that device,
     ![](resources/installation/script-assignment-4.gif)
 
 Now the device should have entered into deep integration mode, and the mixer should show up on the screen of the device.
+
+## Troubleshooting
+
+- **There's no DAW MIDI port (Windows):** The DAW port is a virtual MIDI port created by the drivers of the keyboard when they detect a Komplete Keyboard connected. If it doesn't appear then it might be due to a corrupt driver install or an error on the initialization of the driver. Try to reboot your PC. If that doesn't work, then launch Native Access as an administrator, uninstall Komplete Kontrol, reboot your PC, launch Native Access as an administrator again and re-install Komplete Kontrol.
