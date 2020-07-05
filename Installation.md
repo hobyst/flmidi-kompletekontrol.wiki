@@ -76,7 +76,7 @@ By default, the script is set to interface with Komplete Kontrol S-Series MK2 de
    DEVICE_SERIES = "S_SERIES"
    ```
 
-4. The `DEVICE_SERIES` variable is the one that tells the script which device is interfacing. Change the `"S_SERIES"` for the one matching your device as described on the hashed text. If you are using a device that doesn't belong to the Komplete Kontrol family or you have doubts then this table might help you:
+4. The `DEVICE_SERIES` variable is the one that tells the script which device is interfacing. Change the `"S_SERIES"` text to be the identifier matching your device as described on the hashed text. If you are using a device that doesn't belong to the Komplete Kontrol family or you have doubts then this table might help you:
    
    | Device                              | `DEVICE_SERIES` ID       |
    | ----------------------------------- | ------------------------ |
