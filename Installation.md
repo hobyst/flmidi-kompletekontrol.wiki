@@ -41,19 +41,22 @@ But if you want a more automated install and update process, you can use Git and
 
 Indifferently of whatever installation method you used, the folder structure inside the Hardware folder should look like this:
 
-- [...]*
+- ...
+
 - `Native Instruments Komplete Kontrol/`
+  
   - `.git` (this folder will appear if you used the Git method)
   - `nihia/`
-    - [...]*
+    - ...
     - `nihia.py`
-    - [...]*
-  - [...]*
+    - ...
+  - ...
   - `device_Komplete Kontrol.py`
-  - [...]*
-- [...]*
+  - ...
 
-* means files, in a general manner
+- ...
+
+
 
 If inside the `nihia` folder there's no file called `nihia.py`, then you got the wrong asset file from the Releases page or you did `git clone` without the `--recurse-submodules` argument.
 
