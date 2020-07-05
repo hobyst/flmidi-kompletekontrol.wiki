@@ -66,7 +66,7 @@ By default, the script is set to interface with Komplete Kontrol S-Series MK2 de
 
 1. Go to the folder where the script is located
 
-2. Open it using a text editor (like Notepad) or a code editor (like Visual Studio code)
+2. Open it using a text editor (like Notepad) or a code editor (like Visual Studio Code)
 
 3. Scroll down a few lines and you will find a section defined by a stack of hashes `#` and titled "User-editable constants for script customization". There, you will find a few lines that look like this:
    
@@ -76,7 +76,7 @@ By default, the script is set to interface with Komplete Kontrol S-Series MK2 de
    DEVICE_SERIES = "S_SERIES"
    ```
 
-4. The `DEVICE_SERIES` variable is the one that tells the script which script is interfacing. Change the `"S_SERIES"` for the one matching your device as described on the hashed text. If you are using a device that doesn't belong to the Komplete Kontrol family or you have doubts then this table might help you:
+4. The `DEVICE_SERIES` variable is the one that tells the script which device is interfacing. Change the `"S_SERIES"` for the one matching your device as described on the hashed text. If you are using a device that doesn't belong to the Komplete Kontrol family or you have doubts then this table might help you:
    
    | Device                              | `DEVICE_SERIES` ID       |
    | ----------------------------------- | ------------------------ |
