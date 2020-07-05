@@ -127,6 +127,12 @@ Now the device should have entered into deep integration mode, and the mixer sho
 
 ## Troubleshooting
 
+- **Powercycle your device:** As simple or stupid it might appear to be, turning your device off and on might solve some problems in certain situations. Try it first before doing anything more if you have any problems:
+  
+  - **S-Series:** These ones have a dedicated power on/off button on the back. Use it to turn your device off and back on.
+  
+  - **A-Series and M-Series:** These power on and off only by the USB power. To turn off and on your device, just unplug it from your PC and then plug it back.
+
 - **There's no DAW MIDI port (Windows):** The DAW port is a virtual MIDI port created by the drivers of the keyboard when they detect a Komplete Keyboard connected. If it doesn't appear then it might be due to a corrupt driver install or an error on the initialization of the driver. Try to reboot your PC. If that doesn't work, then:
   
   - Disconnect any NI device from your PC
