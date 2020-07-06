@@ -29,7 +29,7 @@ Puedes ir a la página de [Lanzamientos](https://github.com/hobyst/flmidi-komple
 - Windows: `Documents\Image-Line\FL Studio\Settings\Hardware\`
 - macOS: `Documents/Image-Line/FL Studio/Settings/Hardware/`
 
-Pero si quieres una instalación y actualización más automatizado, puedes usar Git y una terminal:
+Pero si quieres una instalación y actualización más automatizadas, puedes usar Git y una terminal:
 
 1. Descarga e instala [Git](https://git-scm.com/downloads)
 
