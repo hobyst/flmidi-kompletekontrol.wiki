@@ -1,3 +1,15 @@
+#### Summary
+
+1. [Requirements](#requirements)
+
+2. [Download the script](#download-the-script)
+
+3. [Change the device identifier inside the script](#change-the-device-identifier-inside-the-script)
+
+4. [Assign the script to the device inside FL Studio](#assign-the-script-to-the-device-inside-FL-Studio)
+
+5. [Troubleshooting](#troubleshooting)
+
 ## Requirements
 
 - FL Studio 20.7.1 or greater
@@ -119,7 +131,7 @@ You'll have to do this every time you launch FL Studio and only for that device,
    
     ![](resources/installation/script-assignment-3.gif)
 
-6. Finally, select the DAW device, open the "Controller type" menu and select the "Native Instruments Komplete Kontrol (user)" script.
+6. Finally, select the DAW device on both Input and Output lists, open the "Controller type" menu and select the "Native Instruments Komplete Kontrol (user)" script.
    
     ![](resources/installation/script-assignment-4.gif)
 
@@ -146,3 +158,7 @@ Now the device should have entered into deep integration mode, and the mixer sho
   - Run Native Access as an administrator and re-install Komplete Kontrol
   
   - Run Komplete Kontrol as an administrator to finalize the installation of the drivers
+  
+  - Restart your PC once again
+  
+  - If the problem persists, contact Native Instruments to get technical support
