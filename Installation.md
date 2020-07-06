@@ -24,7 +24,7 @@
 
 ## Download the script
 
-You can go to the [Releases](https://github.com/hobyst/flmidi-kompletekontrol/releases) page, go to the latest release, download the "Native Instruments Komplete Kontrol.zip" asset and extract the file on the FL Studio scripts folder, located on:
+You can go to the [Releases](https://github.com/hobyst/flmidi-kompletekontrol/releases) page, go to the latest release, download the "Native-Instruments-Komplete-Kontrol.zip" asset and extract the file on the FL Studio scripts folder, located on:
 
 - Windows: `Documents\Image-Line\FL Studio\Settings\Hardware\`
 - macOS: `Documents/Image-Line/FL Studio/Settings/Hardware/`
