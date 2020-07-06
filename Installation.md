@@ -138,7 +138,7 @@ You'll have to do this every time you launch FL Studio and only for that device,
 
 Now the device should have entered into deep integration mode, and the mixer should show up on the screen of the device.
 
-**Bonus for S-Series keyboards:** There should be a second MIDI script on the list called "Native Instruments Komplete Kontrol (S-Series Custom MIDI Map) (user)". You can link this script to the MIDI port of your keyboard (named "Komplete Kontrol - X") to use the white buttons at the top of the screen when the keyboard is on MIDI mode to trigger different actions inside FL Studio:
+**Bonus for S-Series keyboards:** There should be a second MIDI script on the list called "Native Instruments Komplete Kontrol (S-Series Custom MIDI Map) (user)". You can link this script to the MIDI port of your keyboard (named "Komplete Kontrol - X") to use the white buttons at the top of the screen when the keyboard is on MIDI mode to trigger different actions inside FL Studio (you need to be using the default MIDI template from the Komplete Kontrol software in order for this optional script to work):
 
 | Button | Action                                    |
 |:------ |:----------------------------------------- |
