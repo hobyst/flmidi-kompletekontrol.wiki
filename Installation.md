@@ -6,7 +6,7 @@
 
 3. [Change the device identifier inside the script](#change-the-device-identifier-inside-the-script)
 
-4. [Assign the script to the device inside FL Studio](#assign-the-script-to-the-device-inside-FL-Studio)
+4. [Assign the script to the device inside FL Studio](#assign-the-script-to-the-device-inside-fl-studio)
 
 5. [Troubleshooting](#troubleshooting)
 
@@ -75,7 +75,7 @@ If inside the `nihia` folder there's no file called `nihia.py`, then you got the
 
 Since the script is able to support multiple devices and some of them have differences in their behaviour, the script needs to know which kind of device you are using to make the controller behave properly. It would be possible to make FL Studio do this automatically, but because at the present time there's no way to retrieve the name of the MIDI device the script is running on, you will have to report this manually. As long as you don't change your controller or you use different devices from different series, this will be a one time action.
 
-By default, the script is set to interface with Komplete Kontrol S-Series MK2 devices, Maschine MK3 and Maschine Studio devices. If you are going to use one of devices, you can skip this step and go to the [script assigning](#Assign-the-script-to-the-device-inside-FL-Studio) step.
+By default, the script is set to interface with Komplete Kontrol S-Series MK2 devices, Maschine MK3 and Maschine Studio devices. If you are going to use one of devices, you can skip this step and go to the [script assigning](#assign-the-script-to-the-device-inside-fl-studio) step.
 
 1. Go to the folder where the script is located
 
