@@ -64,6 +64,7 @@ Indifferently of whatever installation method you used, the folder structure ins
     - ...
   - ...
   - `device_Komplete Kontrol.py`
+  - `device_Komplete Kontrol (S-Series MIDI Map).py`
   - ...
 
 - ...
@@ -127,7 +128,7 @@ You'll have to do this every time you launch FL Studio and only for that device,
    
     ![](resources/installation/script-assignment-2.gif)
 
-5. Click on the Enable button to tell FL Studio to recieve MIDI signals from the keyboard. Do it both on the MIDI and the DAW devices. On S-Series, you do it on both the DAW device and the one that is just named "Komplete Kontrol - x".
+5. Click on the Enable button to tell FL Studio to recieve MIDI signals from the keyboard. Do it both on the MIDI and the DAW devices. On S-Series, you do it on both the DAW device and the one that is just named "Komplete Kontrol - X".
    
     ![](resources/installation/script-assignment-3.gif)
 
@@ -136,6 +137,19 @@ You'll have to do this every time you launch FL Studio and only for that device,
     ![](resources/installation/script-assignment-4.gif)
 
 Now the device should have entered into deep integration mode, and the mixer should show up on the screen of the device.
+
+**Bonus for S-Series keyboards:** There should be a second MIDI script on the list called "Native Instruments Komplete Kontrol (S-Series MIDI Map) (user)". You can link this script to the MIDI port of your keyboard (named "Komplete Kontrol - X") to use the white buttons at the top of the screen when the keyboard is on MIDI mode to trigger different actions inside FL Studio:
+
+| Button | Action                                    |
+|:------ |:----------------------------------------- |
+| 1st    | Creates a new pattern and asks for a name |
+| 2nd    | Shows the playlist                        |
+| 3rd    | Shows the channel rack                    |
+| 4th    | Shows the piano roll                      |
+| 5th    | Shows the full-screen plugin picker       |
+| 6th    | Shows the mixer                           |
+| 7th    | Shows the MIDI settings                   |
+| 8th    | Closes all windows                        |
 
 ## Troubleshooting
 
